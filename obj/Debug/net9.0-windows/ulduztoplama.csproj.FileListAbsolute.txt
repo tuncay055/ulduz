@@ -1,0 +1,16 @@
+C:\Users\User\source\repos\ulduztoplama\ulduztoplama\bin\Debug\net9.0-windows\ulduztoplama.exe
+C:\Users\User\source\repos\ulduztoplama\ulduztoplama\bin\Debug\net9.0-windows\ulduztoplama.deps.json
+C:\Users\User\source\repos\ulduztoplama\ulduztoplama\bin\Debug\net9.0-windows\ulduztoplama.runtimeconfig.json
+C:\Users\User\source\repos\ulduztoplama\ulduztoplama\bin\Debug\net9.0-windows\ulduztoplama.dll
+C:\Users\User\source\repos\ulduztoplama\ulduztoplama\bin\Debug\net9.0-windows\ulduztoplama.pdb
+C:\Users\User\source\repos\ulduztoplama\ulduztoplama\obj\Debug\net9.0-windows\ulduztoplama.Form1.resources
+C:\Users\User\source\repos\ulduztoplama\ulduztoplama\obj\Debug\net9.0-windows\ulduztoplama.csproj.GenerateResource.cache
+C:\Users\User\source\repos\ulduztoplama\ulduztoplama\obj\Debug\net9.0-windows\ulduztoplama.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\User\source\repos\ulduztoplama\ulduztoplama\obj\Debug\net9.0-windows\ulduztoplama.AssemblyInfoInputs.cache
+C:\Users\User\source\repos\ulduztoplama\ulduztoplama\obj\Debug\net9.0-windows\ulduztoplama.AssemblyInfo.cs
+C:\Users\User\source\repos\ulduztoplama\ulduztoplama\obj\Debug\net9.0-windows\ulduztoplama.csproj.CoreCompileInputs.cache
+C:\Users\User\source\repos\ulduztoplama\ulduztoplama\obj\Debug\net9.0-windows\ulduztoplama.dll
+C:\Users\User\source\repos\ulduztoplama\ulduztoplama\obj\Debug\net9.0-windows\refint\ulduztoplama.dll
+C:\Users\User\source\repos\ulduztoplama\ulduztoplama\obj\Debug\net9.0-windows\ulduztoplama.pdb
+C:\Users\User\source\repos\ulduztoplama\ulduztoplama\obj\Debug\net9.0-windows\ulduztoplama.genruntimeconfig.cache
+C:\Users\User\source\repos\ulduztoplama\ulduztoplama\obj\Debug\net9.0-windows\ref\ulduztoplama.dll
